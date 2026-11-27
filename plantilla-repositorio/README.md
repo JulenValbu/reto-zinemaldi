@@ -1,4 +1,4 @@
-# RETO · Reto Zinealdi
+# RETO · Reto Zinemaldi
 
 En este reto tenemos que organizar el zinemaldi, todo lo que es la venta de entradas, horarios de las peliculas, horarios de rueda de prensas,
 inicio y registro de usuarios en la aplicacion que tendremos, con su pagina web, base de datos y aplicacion de java conectados entre ellos.
