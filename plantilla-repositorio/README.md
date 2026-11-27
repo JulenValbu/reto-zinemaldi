@@ -1,0 +1,57 @@
+# RETO · Reto Zinealdi
+
+En este reto tenemos que organizar el zinemaldi, todo lo que es la venta de entradas, horarios de las peliculas, horarios de rueda de prensas,
+inicio y registro de usuarios en la aplicacion que tendremos, con su pagina web, base de datos y aplicacion de java conectados entre ellos.
+
+## Equipo
+
+| Integrante | Usuario Git | Responsabilidad principal |
+| --- | --- | --- |
+| Mikel Echeveste | @Echeveste97 | Programación |
+| Julen Valbuena | JulenValbu | Web / Entrega de archivos |
+| Aritz Perez | <@usuario> | BBDD |
+
+## Índice de la documentación
+
+- [Programación (Java)](docs/programacion/README.md)
+- [Base de datos](docs/bbdd/README.md)
+- [Web (HTML y CSS)](docs/web/README.md)
+- [Decisiones técnicas](docs/decisiones-tecnicas.md)
+- [Pendientes, errores conocidos y mejoras](docs/pendientes.md)
+- [Trazabilidad entre módulos](docs/trazabilidad.md)
+- [Evidencias de Git](evidencias/git/proceso.md)
+
+## Estructura del repositorio
+
+<!-- Si vuestro código está en otras carpetas, corregid esta tabla. -->
+
+| Carpeta | Contenido |
+| --- | --- |
+| `programacion/` | Código fuente Java |
+| `bbdd/sql/` | Scripts SQL, numerados por orden de ejecución |
+| `web/` | Páginas HTML y hojas de estilo |
+| `docs/` | Documentación técnica |
+| `evidencias/` | Historiales Git, revisiones y auditoría |
+
+## Cómo empezar
+
+<!-- LAB 05: completad este apartado con las dependencias reales. -->
+
+### Requisitos
+
+| Herramienta | Versión | Para qué |
+| --- | --- | --- |
+| JDK | 25 | Compilar y ejecutar la aplicación |
+| MySQL | <8.0> | Base de datos |
+| <Conector JDBC> | <...> | Conexión de Java con la base de datos |
+| Navegador web | Actual | Ver la web |
+
+### Orden de puesta en marcha
+
+1. Crear la base de datos: ver [guía de reconstrucción](docs/bbdd/README.md).
+2. <Abrir el proyecto Java en Eclipse y configurar la conexión en ...>
+3. <Abrir web/index.html en el navegador.>
+
+### Dependencias entre partes
+
+<Qué parte necesita a cuál. Ejemplo: la aplicación Java no arranca sin la base de datos creada.>
