@@ -1,18 +1,23 @@
 # Modelo relacional
 
-<!-- LAB 03: una línea por tabla. Marcad la clave primaria con PK y cada clave
-     foránea con FK → TABLA.columna. El ejemplo es genérico: sustituidlo. -->
+
 
 ```text
-USUARIO (id_usuario PK, nombre, email UNIQUE, fecha_alta)
-RESERVA (id_reserva PK, fecha, id_usuario FK → USUARIO.id_usuario)
+PELICULAS (Título PK, Director, Durción, AñoLanzamiento, Género, PaisOrigen, Sinopsis)
+SALAS (NumSala PK, Capacidad, Título FK → PELICULAS.Título)
+SALAS_ENTRADAS (NumSala PK FK → SALA.NumSala, IdEntradas PK FK → ENTRADAS.IdEntradas, Dia, Hora)
+ENTRADAS (IdEntradas PK , Precio, Stock, Título FK → PELICULAS.Título)
+ENTRADAS_COMPRADORES (IdEntradas PK FK → ENTRADAS.IdEntradas, Dni PK FK → COMPRADORES.Dni, Cantidad)
+COMPRADORES (Dni PK, Correo Nombre, Apellido, Telefono)
 ```
 
 ## Relaciones
 
 | Relación | Cardinalidad | Lectura en los dos sentidos | Al borrar |
 | --- | --- | --- | --- |
-| USUARIO – RESERVA | 1:N | Un usuario hace 0 o muchas reservas; cada reserva pertenece a un solo usuario | `ON DELETE RESTRICT`: no se puede borrar un usuario con reservas |
+
+| PELICULAS - SALAS | 1:N | Una pelicula se emite en una o mas salas; cada sala emite una pelicula en una hora y dia en específico | `ON DELETE CASCADE` : La pelicula no se puede borrar si tiene una o mas emisiones, `ON UPDATE CASCADE` : Cuando hay un cambio en la peliculas se propaga a las salas |
+| PELICULAS - ENTRADAS | 1:N | Una pelicula puede tener 0 o muchas entradas para una sesion; cada entrada sirve solo para una pelicula en una hora y dia en específico | `ON DELETE CASCADE` : La pelicula no se puede borrar si tiene una o mas emisiones, `ON UPDATE CASCADE` : Cuando hay un cambio en la peliculas se propaga a las entradas |
 | <...> | <...> | <...> | <...> |
 
 ## Transformación desde el modelo E-R

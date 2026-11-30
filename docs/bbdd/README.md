@@ -3,7 +3,7 @@
 <!-- LAB 03: sustituid lo que está entre < > y borrad estos comentarios.
      Añadid el diagrama exportado como modelo-er.png en esta carpeta. -->
 
-- [Diagrama E-R](modelo-er.png)
+- [Diagrama E-R](Diagrama%20Zinemaldi.drawio.png)
 - [Modelo relacional](modelo-relacional.md)
 - [Diccionario de datos](diccionario-datos.md)
 - [Scripts SQL](../../bbdd/sql/)
