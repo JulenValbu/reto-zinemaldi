@@ -1,25 +1,54 @@
--- =============================================================
--- 01-esquema.sql · Creación de las tablas
--- Proyecto: RETO · <Nombre de la organización>
--- SGBD: <MySQL 8 / MariaDB 10>
--- Ejecución: mysql -u root -p <nombre_bd> < bbdd/sql/01-esquema.sql
--- =============================================================
--- LAB 03: sustituid este contenido por vuestro esquema real
--- (o exportadlo con: mysqldump -u root -p --no-data <nombre_bd>).
--- El ejemplo está comentado para que no cree tablas por error.
+create database if not exists zinemaldi;
+use zinemaldi;
 
--- CREATE TABLE usuario (
---     id_usuario  INT          AUTO_INCREMENT PRIMARY KEY,
---     nombre      VARCHAR(100) NOT NULL,
---     email       VARCHAR(150) NOT NULL UNIQUE,
---     fecha_alta  DATE         NOT NULL DEFAULT (CURRENT_DATE)
--- );
---
--- CREATE TABLE reserva (
---     id_reserva  INT  AUTO_INCREMENT PRIMARY KEY,
---     fecha       DATE NOT NULL,
---     id_usuario  INT  NOT NULL,
---     -- Un usuario con reservas no se puede borrar
---     CONSTRAINT fk_reserva_usuario FOREIGN KEY (id_usuario)
---         REFERENCES usuario (id_usuario) ON DELETE RESTRICT
--- );
+create table peliculas (
+    titulo varchar(150) primary key,
+    director varchar(100) not null,
+    duracion int not null, 
+    añolanzamiento int not null,
+    genero varchar(50),
+    paisorigen varchar(50),
+    sinopsis text
+);
+
+create table sala (
+    numsala int primary key,
+    capacidad int not null,
+    titulo varchar(150) not null,
+    foreign key (titulo) references peliculas(titulo) on delete cascade on update cascade
+);
+
+create table entradas (
+    identradas int primary key,
+    precio decimal(8, 2) not null,
+    stock int not null default 0,
+    titulo varchar(150) not null,
+    foreign key (titulo) references peliculas(titulo) on delete cascade on update cascade
+);
+
+create table compradores (
+    dni varchar(15) primary key,
+    correo varchar(100) not null,
+    nombre varchar(50) not null,
+    apellido varchar(50) not null,
+    telefono varchar(20)
+);
+
+create table salas_entradas (
+    numsala int,
+    identradas int,
+    dia date not null,
+    hora time not null,
+    primary key (numsala, identradas),
+    foreign key (numsala) references sala(numsala) on delete cascade on update cascade,
+    foreign key (identradas) references entradas(identradas) on delete cascade on update cascade
+);
+
+create table entradas_compradores (
+    identradas int,
+    dni varchar(15),
+    cantidad int not null default 1,
+    primary key (identradas, dni),
+    foreign key (identradas) references entradas(identradas) on delete cascade on update cascade,
+    foreign key (dni) references compradores(dni) on delete cascade on update cascade
+);
