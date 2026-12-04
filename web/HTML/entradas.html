@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi cuenta - Zinemaldia</title>
+    <link rel="stylesheet" href="../css/EstiloWeb.css">
+</head>
+<body>
+    <div class="pagina sin-lateral">
+
+        <header class="cabecera">
+            <h1>Donostia Zinemaldia 2026</h1>
+            <nav aria-label="Principal">
+                <a href="Pagina web zinemaldi.html">Inicio</a>
+                <a href="entradas.html">Entradas</a>
+                <a href="Conoce Donosti.html">Conoce Donosti</a>
+            </nav>
+        </header>
+
+        <main class="contenido">
+            <h2>Mi cuenta</h2>
+            <p>Para comprar entradas necesitas una cuenta. Si ya tienes una, inicia sesión.</p>
+
+            <div class="formularios">
+
+                <section class="formulario">
+                    <h3>Registro</h3>
+                    <form>
+                        <label for="reg-nombre">Nombre</label>
+                        <input type="text" id="reg-nombre" name="nombre" placeholder="Escribe tu nombre" required>
+
+                        <label for="reg-apellidos">Apellidos</label>
+                        <input type="text" id="reg-apellidos" name="apellidos" placeholder="Escribe tus apellidos" required>
+
+                        <label for="reg-email">Correo electrónico</label>
+                        <input type="email" id="reg-email" name="email" placeholder="Escribe tu correo" required>
+
+                        <label for="reg-email2">Repetir correo electrónico</label>
+                        <input type="email" id="reg-email2" name="email2" placeholder="Vuelve a escribir tu correo" required>
+
+                        <label for="reg-contrasena">Contraseña (mínimo 8 caracteres)</label>
+                        <input type="password" id="reg-contrasena" name="contrasena" minlength="8" required>
+
+                        <label for="reg-contrasena2">Repetir contraseña</label>
+                        <input type="password" id="reg-contrasena2" name="contrasena2" minlength="8" required>
+
+                        <button type="submit">Registrarse</button>
+                    </form>
+                </section>
+
+                <section class="formulario">
+                    <h3>Iniciar sesión</h3>
+                    <form>
+                        <label for="ini-email">Correo electrónico</label>
+                        <input type="email" id="ini-email" name="email" placeholder="Escribe tu correo" required>
+
+                        <label for="ini-contrasena">Contraseña</label>
+                        <input type="password" id="ini-contrasena" name="contrasena" required>
+
+                        <button type="submit">Iniciar sesión</button>
+                    </form>
+                </section>
+
+                <section class="formulario">
+                    <h3>Recuperar contraseña</h3>
+                    <p>Escribe tu correo y pulsa enviar. Recibirás un enlace para restablecer tu contraseña.</p>
+                    <form>
+                        <label for="rec-email">Correo electrónico</label>
+                        <input type="email" id="rec-email" name="email" placeholder="Escribe tu correo" required>
+
+                        <button type="submit">Enviar enlace</button>
+                    </form>
+                </section>
+
+            </div>
+        </main>
+
+        <footer class="pie">
+            <p>2026 Zinemaldia Donostia</p>
+            <p><a href="#">Aviso legal</a> | <a href="#">Contacto</a> | <a href="#">Preguntas frecuentes</a></p>
+        </footer>
+
+    </div>
+</body>
+</html>
