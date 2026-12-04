@@ -1,7 +1,5 @@
 # Documentación de la base de datos
 
-<!-- LAB 03: sustituid lo que está entre < > y borrad estos comentarios.
-     Añadid el diagrama exportado como modelo-er.png en esta carpeta. -->
 
 - [Diagrama E-R](Diagrama%20Zinemaldi.drawio.png)
 - [Modelo relacional](modelo-relacional.md)
@@ -10,7 +8,7 @@
 
 ## Cómo reconstruir la base de datos
 
-Requisitos: <MySQL 8 o MariaDB 10>, usuario con permiso para crear bases de datos.
+Requisitos: MySQL 8, usuario con permiso para crear bases de datos.
 
 Desde la raíz del repositorio:
 
