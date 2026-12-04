@@ -13,33 +13,15 @@ COMPRADORES (Dni PK, Correo Nombre, Apellido, Telefono)
 
 ## Relaciones
 
-| Relación | Cardinalidad | Lectura en los dos sentidos | Al borrar |
-| --- | --- | --- | --- |
-
 | PELICULAS - SALAS | 1:N | Una pelicula se emite en una o mas salas; cada sala emite una pelicula en una hora y dia en específico | `ON DELETE CASCADE` : La pelicula no se puede borrar si tiene una o mas emisiones, `ON UPDATE CASCADE` : Cuando hay un cambio en la peliculas se propaga a las salas |
 | PELICULAS - ENTRADAS | 1:N | Una pelicula puede tener 0 o muchas entradas para una sesion; cada entrada sirve solo para una pelicula en una hora y dia en específico | `ON DELETE CASCADE` : La pelicula no se puede borrar si tiene una o mas emisiones, `ON UPDATE CASCADE` : Cuando hay un cambio en la peliculas se propaga a las entradas |
-| <...> | <...> | <...> | <...> |
+| SALAS - ENTRADAS | N:M | Una sala puede tener 0 o mas entradas para una sesion; cada entrada sirve para solo una sala en una hora y dia especifico | `ON DELETE CASCADE` : La sala no se puede borrar si tiene una o mas emisiones, `ON UPDATE CASCADE` : Cuando hay un cambio en la sala se propaga a las entradas |
+| ENTRADAS - COMPRADORES | N:M | El comprador puede comprar 0 o mas entradas; cada entrada es vendida para solo uno o mas compradores | `ON DELETE CASCADE` : El comprador no se puede borrar si tiene una o mas entradas, `ON UPDATE CASCADE` : Cuando hay un cambio en la entrada se propaga al comprador |
 
 ## Transformación desde el modelo E-R
 
-<Qué entidades o relaciones del DER han cambiado al pasar a tablas. Por ejemplo: la relación N:M entre USUARIO y ACTIVIDAD se convierte en la tabla INSCRIPCION.>
-
-## Diagrama (opcional, Mermaid)
-
-<!-- GitHub y GitLab dibujan este bloque. Sustituid el ejemplo o borradlo. -->
-
-```mermaid
-erDiagram
-    USUARIO ||--o{ RESERVA : realiza
-    USUARIO {
-        int id_usuario PK
-        varchar nombre
-        varchar email UK
-        date fecha_alta
-    }
-    RESERVA {
-        int id_reserva PK
-        date fecha
-        int id_usuario FK
-    }
-```
+La entidad "PELICULAS" pasa a ser una tabla llamada PELICULAS.
+La entidad "SALAS" pasa a ser una tabla llamada SALAS.
+La entidad "ENTRADAS" pasa a ser una tabla llamada ENTRADAS.
+La relacion N:M entre "SALAS - ENTRADAS" pasa a ser la tabla SALAS_ENTRADAS.
+La relacion N:M entre "ENTRADAS - COMPRADORES" pasa a ser la tabla ENTRADAS_COMPRADORES.
