@@ -8,7 +8,7 @@ inicio y registro de usuarios en la aplicacion que tendremos, con su pagina web,
 | Integrante | Usuario Git | Responsabilidad principal |
 | --- | --- | --- |
 | Mikel Echeveste | @Echeveste97 | Programación |
-| Julen Valbuena | JulenValbu | Web / Entrega de archivos |
+| Julen Valbuena | @JulenValbu | Web / Entrega de archivos |
 | Aritz Perez | <@usuario> | BBDD |
 
 ## Índice de la documentación
