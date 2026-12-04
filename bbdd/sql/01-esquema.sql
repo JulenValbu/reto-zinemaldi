@@ -1,4 +1,3 @@
-@ -1,25 +1,191 @@
 -- =============================================================
 -- 01-esquema.sql · Creación de las tablas
 -- Proyecto: RETO · GRUPO 2
