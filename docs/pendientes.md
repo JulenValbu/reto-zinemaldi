@@ -7,6 +7,16 @@
 
 | ID | Tipo | Módulo | Ubicación | Descripción | Prioridad |
 | --- | --- | --- | --- | --- | --- |
-| P-01 | Pendiente | Programación | `UsuarioService.buscarUsuario` | Sustituir la lista en memoria por una consulta SQL | Alta |
-| E-01 | Error conocido | Web | `contacto.html` | El campo teléfono no tiene `<label>` | Media |
-| M-01 | Mejora | BBDD | tabla `reserva` | Índice por fecha para acelerar búsquedas | Baja |
+| E-01 | Error conocido | Web / BBDD | `entradas.html`, tabla `compradores` | El registro no pide `dni` (clave primaria de `compradores`) | Alta |
+| E-02 | Error conocido | Web / BBDD | `entradas.html`, tabla `compradores` | Las contraseñas del registro y del inicio de sesión no tienen columna en la base de datos | Alta |
+| E-03 | Error conocido | Web | `entradas.html` | Los tres formularios no tienen `action` ni `method`: no envían los datos a ninguna parte | Alta |
+| P-01 | Pendiente | Web / BBDD | `entradas.html`, tabla `compradores` | El campo opcional `telefono` no aparece en el formulario de registro | Baja |
+| E-04 | Error conocido | Web | Pie de las tres páginas | «Aviso legal», «Contacto» y «Preguntas frecuentes» apuntan a `#` | Media |
+| M-01 | Mejora | Web | Portada | Los `alt` de los carteles son genéricos («Cartel de la película 1») | Baja |
+| M-02 | Mejora | Web | `web/css/EstiloWeb.css` | Pasar los colores a variables en `:root` para cambiarlos en un solo sitio | Baja |
+| M-03 | Mejora | Web | `web/HTML/`, `web/css/`, `web/img/` | Renombrar archivos con espacios y mayúsculas (`Conoce Donosti.html`, `EstiloWeb.css`...) y actualizar los enlaces | Baja |
+| P-02 | Pendiente | Web | Las 3 páginas | Pasar el validador W3C y anotar los resultados | Media |
+| P-03 | Pendiente | Web | Las 3 páginas | Pasar Lighthouse (accesibilidad) y anotar la puntuación | Media |
+| P-04 | Pendiente | Web | `docs/web/estilos.md` | Que Mikel pruebe a cambiar el color siguiendo solo esa guía | Media |
+| M-04 | Mejora | BBDD | Columna `peliculas.añolanzamiento` | La `ñ` en el nombre de la columna puede dar problemas de codificación | Baja |
+| P-05 | Pendiente | BBDD | Columna `peliculas.duracion` | Confirmar la unidad (¿minutos?) y escribirla en el diccionario | Baja |

@@ -3,7 +3,7 @@
 ## Guía rápida
 
 - **Ver la web:** abrir `web/HTML/Pagina web zinemaldi.html` en el navegador, o usar la extensión Live Server de VS Code.
-- **Cambiar colores y tipografía:** PENDIENTE. El CSS es `web/css/EstiloWeb.css` y no usa variables (ver [estilos.md](estilos.md)).
+- **Cambiar colores y tipografía:** el CSS (`web/css/EstiloWeb.css`) no usa variables. Para cambiar un color, abre el archivo, pulsa `Ctrl + H`, escribe el color actual y el nuevo y pulsa «Reemplazar todo». La tipografía está en la línea 6 (`font-family`). Detalles en [estilos.md](estilos.md).
 - **Añadir una página:** crear el archivo en `web/HTML/`, enlazar `../css/EstiloWeb.css` en el `<head>` y añadir su enlace al menú de las tres páginas existentes.
 
 ## Mapa de navegación
@@ -69,5 +69,5 @@ Desajustes con la base de datos (anotados en `pendientes.md`):
 | `alt` en todas las imágenes | Sí | Los carteles de la portada tienen un `alt` genérico («Cartel de la película 1») |
 | `<label>` en todos los campos | Sí | Todos los campos de `entradas.html` tienen `<label for>` |
 | Un solo `<h1>` por página | Sí | Comprobado con `grep`: uno por página |
-| Validador W3C sin errores | PENDIENTE | |
-| Lighthouse, accesibilidad | PENDIENTE | |
+| | Validador W3C sin errores | No comprobado | No se ha pasado el validador en las tres páginas. Pendiente → [pendientes.md](../pendientes.md) |
+| Lighthouse, accesibilidad | No comprobado | No se ha ejecutado. Pendiente → [pendientes.md](../pendientes.md) |
