@@ -20,3 +20,4 @@
 | P-04 | Pendiente | Web | `docs/web/estilos.md` | Que Mikel pruebe a cambiar el color siguiendo solo esa guía | Media |
 | M-04 | Mejora | BBDD | Columna `peliculas.añolanzamiento` | La `ñ` en el nombre de la columna puede dar problemas de codificación | Baja |
 | P-05 | Pendiente | BBDD | Columna `peliculas.duracion` | Confirmar la unidad (¿minutos?) y escribirla en el diccionario | Baja |
+| E-05 | Error conocido | Programación / BBDD | `programacion/src/com/reto/` | El código Java es el del polideportivo (`Usuario`, `Reserva`, `Pista`) y no usa las tablas de Zinemaldi (`compradores`, `peliculas`...) | Alta |
