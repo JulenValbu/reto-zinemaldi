@@ -1,16 +1,11 @@
-# Trazabilidad de una funcionalidad
+# Trazabilidad
 
-<!-- LAB 05: elegid una funcionalidad completa del RETO y usad nombres reales
-     que existan en el código, la base de datos y la web. El ejemplo es orientativo. -->
-
-**Funcionalidad:** <registro de un nuevo usuario>
+**Funcionalidad:** compra de una entrada para una película del festival.
 
 | Capa | Elemento | Detalle |
-| --- | --- | --- |
-| Web | `<registro.html>` | <Formulario con nombre, email y contraseña> |
-| Java | `<UsuarioService.registrar(Usuario)>` | <Valida los datos y llama a UsuarioDAO.insertar> |
-| BBDD | tabla `<usuario>` | <Columnas nombre, email (UNIQUE), fecha_alta> |
+|------|----------|---------|
+| Web | `index.html` | Información de la película y horarios que ve el usuario antes de comprar |
+| Java | `Reto1Grupo2` (opción «Comprar entrada» del menú) | Pide película, hora y número de entradas, calcula el coste (`String.format("%.2f", coste)`) y lo muestra |
+| BBDD | tablas `entradas`, `compradores`, `entradas_compradores`, `peliculas`, `sala`, `salas_entradas` | Relacionan la entrada con la película, la sala y el comprador |
 
-## Recorrido
-
-<En 3-4 frases: qué pasa desde que la persona usa la web hasta que el dato queda guardado, y qué ocurre si algo falla. Ejemplo: el formulario envía los datos, la clase los valida y los inserta; si el email ya existe, la restricción UNIQUE lo impide y se muestra un error.>
+**Recorrido:** el usuario consulta la película y los horarios en la web, inicia sesión en la aplicación Java y elige «Comprar entrada» en el menú. La clase `Reto1Grupo2` recoge los datos, calcula el coste y lo muestra. En el modelo de datos, la compra se representa con una fila en `entradas` unida al comprador mediante `entradas_compradores` y a su sala mediante `salas_entradas`. Actualmente el código Java no persiste la compra en la base de datos (ver `P-03` en `pendientes.md`).
