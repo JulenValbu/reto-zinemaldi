@@ -45,7 +45,7 @@ inicio y registro de usuarios en la aplicacion que tendremos, con su pagina web,
 
 ### Orden de puesta en marcha
 
-1. Clonar el repositorio: `git clone <URL-del-repositorio>`.
+1. Clonar el repositorio: `git clone https://github.com/JulenValbu/reto-zinemaldi`.
 2. Crear la base de datos: ejecutar en MySQL los scripts de `bbdd/sql/` por orden de numeración (empezando por `01-esquema.sql`). Más detalle en la [guía de reconstrucción](docs/bbdd/README.md).
 3. Abrir el proyecto Java en Eclipse (File > Import > Existing Projects into Workspace, y seleccionar la carpeta `programacion/`).
 4. Añadir el conector JDBC al proyecto (clic derecho en el proyecto > Build Path > Add External Archives, y elegir el `.jar` del conector).
