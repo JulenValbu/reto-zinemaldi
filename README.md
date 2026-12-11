@@ -9,7 +9,7 @@ inicio y registro de usuarios en la aplicacion que tendremos, con su pagina web,
 | --- | --- | --- |
 | Mikel Echeveste | @Echeveste97 | Programación |
 | Julen Valbuena | @JulenValbu | Web / Entrega de archivos |
-| Aritz Perez | <@usuario> | BBDD |
+| Aritz Perez | @Aritz05 | BBDD |
 
 ## Índice de la documentación
 
@@ -22,8 +22,6 @@ inicio y registro de usuarios en la aplicacion que tendremos, con su pagina web,
 - [Evidencias de Git](evidencias/git/proceso.md)
 
 ## Estructura del repositorio
-
-<!-- Si vuestro código está en otras carpetas, corregid esta tabla. -->
 
 | Carpeta | Contenido |
 | --- | --- |
