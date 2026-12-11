@@ -21,3 +21,8 @@
 | M-04 | Mejora | BBDD | Columna `peliculas.añolanzamiento` | La `ñ` en el nombre de la columna puede dar problemas de codificación | Baja |
 | P-05 | Pendiente | BBDD | Columna `peliculas.duracion` | Confirmar la unidad (¿minutos?) y escribirla en el diccionario | Baja |
 | E-05 | Error conocido | Programación / BBDD | `programacion/src/com/reto/` | El código Java es el del polideportivo (`Usuario`, `Reserva`, `Pista`) y no usa las tablas de Zinemaldi (`compradores`, `peliculas`...) | Alta |
+| P-06 | Pendiente | Programación | `GestorReservas()` (línea 20) | Las pistas están escritas en el código; cargarlas desde la base de datos | Media |
+| P-07 | Pendiente | Programación | `GestorReservas.gastoTotal` (línea 107) | Revisar el cálculo del gasto total: el TODO no indica qué falla y hay que concretarlo | Media |
+| P-08 | Pendiente | Programación | `GestorUsuarios.usuarios` (línea 12) | Los usuarios solo se guardan en memoria; guardarlos en la base de datos | Alta |
+| P-09 | Pendiente | Programación | `GestorUsuarios.registrarUsuario` (línea 24) | Decidir si el límite `MAX_USUARIOS = 50` es correcto y qué mensaje se muestra al alcanzarlo | Baja |
+| E-06 | Error conocido | Programación | `programacion/src/` y `programacion/src/src/` | El código Java está duplicado en dos carpetas | Media |
