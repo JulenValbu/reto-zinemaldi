@@ -51,7 +51,7 @@ inicio y registro de usuarios en la aplicacion que tendremos, con su pagina web,
 4. Añadir el conector JDBC al proyecto (clic derecho en el proyecto > Build Path > Add External Archives, y elegir el `.jar` del conector).
 5. Configurar la conexión con la base de datos en el código Java: URL `jdbc:mysql://localhost:3306/zinemaldi` y el usuario y la contraseña de vuestro MySQL.
 6. Ejecutar la aplicación Java desde Eclipse (Run As > Java Application).
-7. Abrir `web/index.html` en el navegador.
+7. Abrir `web/HTML/Pagina web zinemaldi.html` en el navegador.
 
 ### Dependencias entre partes
 
