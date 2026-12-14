@@ -2,46 +2,8 @@ package reto1.plaiaundi;
 
 import java.util.Scanner;
 
-/**
- * Aplicación de consola del festival de cine de Donosti (74 edición).
- * <p>
- * Permite iniciar sesión con un usuario y una contraseña y, una vez dentro,
- * consultar las películas y sus horarios, comprar entradas y acceder al
- * apartado de prensa, que solo está disponible para usuarios acreditados.
- * </p>
- * <p>
- * Los datos (usuarios, contraseñas, películas, horas y acreditaciones de
- * prensa) se guardan en arrays paralelos definidos en el propio código: la
- * posición {@code i} de un array se corresponde con la posición {@code i} de
- * su pareja. De momento el programa no se conecta a la base de datos.
- * </p>
- *
- * @author Grupo 2 (Reto Zinemaldi)
- */
 public class Reto1Grupo2 {
 
-	/**
-	 * Punto de entrada de la aplicación. Ejecuta todo el programa por consola.
-	 * <p>
-	 * Flujo general:
-	 * </p>
-	 * <ol>
-	 * <li>Inicio de sesión: pide usuario y contraseña y se repite hasta que
-	 * ambos sean correctos.</li>
-	 * <li>Menú principal: ver películas, ver horarios, comprar entrada, apartado
-	 * prensa o salir.</li>
-	 * <li>Compra de entrada: elección de película, hora y número de entradas,
-	 * con cálculo del coste (12,95 € por entrada) y resumen por pantalla. La
-	 * compra no se guarda.</li>
-	 * <li>Apartado prensa: submenú informativo solo para usuarios acreditados
-	 * (array {@code Prensa}).</li>
-	 * </ol>
-	 * <p>
-	 * El programa termina al elegir la opción «Salir» del menú principal.
-	 * </p>
-	 *
-	 * @param args argumentos de línea de comandos (no se utilizan)
-	 */
 	public static void main(String[] args) {
 
 		Scanner sc = new Scanner(System.in);
