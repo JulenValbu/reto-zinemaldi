@@ -2,7 +2,7 @@
 
 ## Guía rápida
 
-- **Ver la web:** abrir `web/HTML/Pagina web zinemaldi.html` en el navegador, o usar la extensión Live Server de VS Code.
+- **Ver la web:** abrir `web/HTML/index.html` en el navegador, o usar la extensión Live Server de VS Code.
 - **Cambiar colores y tipografía:** el CSS (`web/css/EstiloWeb.css`) no usa variables. Para cambiar un color, abre el archivo, pulsa `Ctrl + H`, escribe el color actual y el nuevo y pulsa «Reemplazar todo». La tipografía está en la línea 6 (`font-family`). Detalles en [estilos.md](estilos.md).
 - **Añadir una página:** crear el archivo en `web/HTML/`, enlazar `../css/EstiloWeb.css` en el `<head>` y añadir su enlace al menú de las tres páginas existentes.
 
@@ -10,8 +10,8 @@
 
 ```mermaid
 flowchart LR
-    index["Pagina web zinemaldi.html (portada)"] --> entradas[entradas.html]
-    index --> donosti["Conoce Donosti.html"]
+    index["index.html (portada)"] --> entradas[entradas.html]
+    index --> donosti["conoce-donosti.html"]
     entradas --> index
     entradas --> donosti
     donosti --> index
@@ -24,9 +24,9 @@ La portada tiene además dos enlaces internos del menú: `#noticias` y `#pelicul
 
 | Archivo | Finalidad | Se llega desde |
 | --- | --- | --- |
-| `Pagina web zinemaldi.html` | Portada del festival: noticias y películas | Menú «Inicio» de las tres páginas |
+| `index.html` | Portada del festival: noticias y películas | Menú «Inicio» de las tres páginas |
 | `entradas.html` | «Mi cuenta»: registro, inicio de sesión y recuperación de contraseña, necesarios para comprar entradas | Menú «Entradas» de las tres páginas y botón «Ir a mi cuenta» de la portada |
-| `Conoce Donosti.html` | Información sobre Donostia con galería de imágenes | Menú «Conoce Donosti» de las tres páginas |
+| `conoce-donosti.html` | Información sobre Donostia con galería de imágenes | Menú «Conoce Donosti» de las tres páginas |
 
 ## Bloques comunes
 
@@ -37,7 +37,7 @@ La portada tiene además dos enlaces internos del menú: `#noticias` y `#pelicul
 
 - **Portada:** carteles de tres películas y un botón «Ir a mi cuenta» que lleva a `entradas.html`.
 - **entradas.html:** tres formularios (ver la sección siguiente).
-- **Conoce Donosti.html:** dos grupos de imágenes con su `alt` (Playa de Ondarreta, parte vieja, Hondarribi, sidrería, entre otras).
+- **conoce-donosti.html:** dos grupos de imágenes con su `alt` (Playa de Ondarreta, parte vieja, Hondarribi, sidrería, entre otras).
 
 ## Formularios
 

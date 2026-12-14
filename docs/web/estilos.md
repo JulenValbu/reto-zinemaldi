@@ -24,7 +24,7 @@ Tipografía: `Arial, sans-serif` (línea 6).
 | Clase | Dónde se usa | Qué hace |
 | --- | --- | --- |
 | `.pagina` | Todas las páginas | Contenedor general (rejilla CSS Grid, ancho máximo 1100px) |
-| `.sin-lateral` | `entradas.html` y `Conoce Donosti.html` | Variante de `.pagina` sin columna lateral |
+| `.sin-lateral` | `entradas.html` y `conoce-donosti.html` | Variante de `.pagina` sin columna lateral |
 | `.cabecera` | Todas las páginas | Cabecera con el título y el menú `nav` |
 | `.contenido` | Todas las páginas | Zona principal (`main`) |
 | `.lateral` | Portada | Columna lateral (`aside`) |
@@ -32,7 +32,7 @@ Tipografía: `Arial, sans-serif` (línea 6).
 | `.boton` | Portada | Enlace con aspecto de botón |
 | `.peliculas`, `.pelicula` | Portada | Lista de carteles y cada tarjeta de película |
 | `.formularios`, `.formulario` | `entradas.html` | Contenedor y bloque de cada formulario |
-| `.tarjetas`, `.tarjeta` | `Conoce Donosti.html` | Galería de imágenes con texto |
+| `.tarjetas`, `.tarjeta` | `conoce-donosti.html` | Galería de imágenes con texto |
 
 ## Diseño adaptable
 
