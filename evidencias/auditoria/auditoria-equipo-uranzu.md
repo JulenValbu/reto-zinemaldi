@@ -1,7 +1,7 @@
-# Auditoría de la documentación · Equipo <X>
+# Auditoría de la documentación · Equipo Uranzu
 
 - **Auditado por:** Equipo 2 (Grupo 2, Reto Zinemaldi)
-- **Repositorio y commit revisado:** <url> @ <hash>
+- **Repositorio y commit revisado:** https://github.com/ikocw-dam/entornos_documentacion @ 6cdb0d9
 - **Fecha:** 2026-12-18
 
 ## Checklist
@@ -9,7 +9,7 @@
 | # | Comprobación | Sí / Parcial / No | Tiempo | Evidencia u observación |
 | --- | --- | --- | --- | --- |
 | 1 | Entiendo qué es el proyecto leyendo solo el README | | | |
-| 2 | Desde el README llego a toda la documentación sin enlaces rotos | | | |
+| 2 | Desde el README llego a toda la documentación sin enlaces rotos | Sí | X min | Los 7 enlaces del índice del `README.md` abren en la web de GitHub (`docs/programacion/README.md`, `docs/bbdd/README.md`, `docs/web/README.md`, `docs/decisiones-tecnicas.md`, `docs/pendientes.md`, `docs/trazabilidad.md`, `evidencias/git/proceso.md`). Ninguno da 404. |
 | 3 | Identifico las clases Java principales y su responsabilidad | | | |
 | 4 | El Javadoc existe o se explica cómo generarlo, y se genera | | | |
 | 5 | Entiendo el modelo de datos: entidades, relaciones y cardinalidades | | | |
@@ -29,5 +29,3 @@
 | 2 | | | | |
 
 ## Lo mejor de esta documentación
-
-<Una cosa que copiaríais para vuestro repositorio.>
