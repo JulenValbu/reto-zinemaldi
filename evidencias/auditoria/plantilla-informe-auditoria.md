@@ -1,11 +1,8 @@
 # Auditoría de la documentación · Equipo <X>
 
-<!-- LAB 07: copiad este archivo como auditoria-equipo-<X>.md y rellenadlo
-     usando SOLO lo que hay en el repositorio auditado. -->
-
-- **Auditado por:** Equipo <Y>
+- **Auditado por:** Equipo 2 (Grupo 2, Reto Zinemaldi)
 - **Repositorio y commit revisado:** <url> @ <hash>
-- **Fecha:** <2026-11-xx>
+- **Fecha:** 2026-12-18
 
 ## Checklist
 
